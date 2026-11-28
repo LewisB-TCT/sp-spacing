@@ -2,6 +2,7 @@
   "name": "sp-spacing",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "SP Spacing: a SharePoint web part for page spacing, column gaps and lines, and page width.",
   "engines": {
     "node": ">=16.13.0 <19.0.0"

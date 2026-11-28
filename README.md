@@ -51,3 +51,7 @@ The code is in `src/webparts/spSpacing/`:
 - `loc/en-us.js`: all the wording in the settings pane.
 
 Built with SharePoint Framework 1.18.2.
+
+## Licence
+
+MIT: see [LICENSE](LICENSE). Free to use, change and share; keep the copyright notice.
