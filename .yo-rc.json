@@ -1,0 +1,17 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.19.1",
+    "version": "1.18.2",
+    "libraryName": "sp-spacing",
+    "libraryId": "29629cbb-52eb-4ffe-861c-f79d10b8f840",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "sp-spacing",
+    "solutionShortDescription": "Page spacing, column gaps and lines, and page width",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
